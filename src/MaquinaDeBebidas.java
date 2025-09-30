@@ -3,7 +3,7 @@ public class MaquinaDeBebidas {
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
         System.out.println("-- Maquina de bebidas acordar --");
-        System.out.println("Escolha sua bebida: \n1 - café \n2 - chá");
+        System.out.println("Escolha sua bebida: \n1 - café \n2 - chá ");
         int escolha = scanner.nextInt();
         Bebida bebidaSelecionada = null;
 
